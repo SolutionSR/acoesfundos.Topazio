@@ -1,0 +1,139 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Sequência" VisualBasic.Settings="{x:Null}" sap:VirtualizedContainerService.HintSize="466,1189" sap2010:WorkflowViewState.IdRef="Sequência_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Runtime.InteropServices</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.Bcl.AsyncInterfaces</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Composition</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization</AssemblyReference>
+      <AssemblyReference>System.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.ValueTuple</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.DataService.Activities.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Testing.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Web.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Workflow</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Sequência" sap:VirtualizedContainerService.HintSize="476,1124" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard WebDriverMode="{x:Null}" AttachMode="SingleWindow" CloseMode="Always" DisplayName="Ações e fundos imobiliários" sap:VirtualizedContainerService.HintSize="434,1034" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" ScopeGuid="d15123d1-ccd0-4196-a9d0-4d6b6e926fc9" Timeout="60" Version="V1">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Fazer" sap:VirtualizedContainerService.HintSize="400,808" sap2010:WorkflowViewState.IdRef="Sequence_5">
+            <Sequence.Variables>
+              <Variable x:TypeArguments="x:String" Name="caminhoSQL" />
+              <Variable x:TypeArguments="x:String" Default="08/12/2022" Name="dataAcoes" />
+              <Variable x:TypeArguments="x:String" Default="[&quot;Negócios Consolidados do Pregão (Listado)Baixar arquivo / Consultar na Tela&quot;+dataExtracao+&quot;*&quot;]" Name="dataPregao" />
+              <Variable x:TypeArguments="x:String" Default="08/12/2022" Name="dataExtracao" />
+            </Sequence.Variables>
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:MaximizeWindow Window="{x:Null}" DisplayName="Maximize Window" sap:VirtualizedContainerService.HintSize="358,32" sap2010:WorkflowViewState.IdRef="MaximizeWindow_1" />
+            <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into" EmptyFieldMode="SingleLine" sap:VirtualizedContainerService.HintSize="358,233" sap2010:WorkflowViewState.IdRef="NTypeInto_1" Text="%[k(end)]" Version="V1" />
+            <uix:NClick ClickType="Single" DisplayName="Click '09/12/2022'" sap:VirtualizedContainerService.HintSize="358,166" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d15123d1-ccd0-4196-a9d0-4d6b6e926fc9" Version="V1">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="https://arquivos.b3.com.br/Web/Consolidated?lang=pt" DesignTimeRectangle="119, 305, 730, 54" ElementType="Text" FriendlyName="'09/12/2022'" FullSelectorArgument="[String.Format(&quot;&lt;webctrl id='bvmf_iframe' tag='IFRAME' /&gt;&lt;webctrl aaname='{0}' parentid='wrapper' tag='A' /&gt;&quot;, dataAcoes)]" FuzzyAccuracy="0.69" FuzzySelectorArgument="[String.Format(&quot;&lt;webctrl id='bvmf_iframe' tag='IFRAME' /&gt;&lt;webctrl aaname='{0}' parentid='wrapper' tag='A' type='' check:innerText='{0}' /&gt;&quot;, dataAcoes)]" Guid="39e4ec6d-9470-4359-a0d7-5168b331f9e5" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAt4AAAA6CAYAAACH3l7iAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAS9SURBVHhe7d3LbhxFFAbgLLjt2HJ7Fd4kgoglingI4E0QPABEQrDlJiBBsAEvE8ALj1ESJ7Zn2fQZ1FK7XN1dY08XnpmvpU/y1DmnvP3Vqu6+tVwum47L5XK5XC6Xy+Xa/BVZW/AuvA4PDwEA2GPXuS4FbwAAYB6CNwAAVCB4AwBABYI3AABUIHgDAEAFgjcAAFQgeAMAQAWCNwAAVCB4AwBABYI3AABUIHgDAEAFgjcAAFQgeAMAQAWCNwAAVCB4AwBABYI3AABUIHgDAEAFOxW8b797ZyVXu6459wYAYPftXPDOrW+C0A0AsN3+enbefPLwWfPh7ycr8fff7Vqudw7Vg3fpneOub53A2/X2Z4fmp+qptO8q8yW9pfuW9gEA7LtHJ+fN7fuPmxe+OGpufX7Ri/eOmnfa2p9tT252k6oF735Q7BvrHfqdk+vPzaXr6e+cfi3tT3+n+vW+sb7c73X7AABYNj8vTpvXvlo0r9xbNB/8+qT5YXHWPD07X/m+/ftuu/ZyW3u97bl/fJrdY1OqBO+hYJhbHwuQV6n11+Pvsb6pPdadH+pP14f60lppHwAA/93pjtD91tfHzYORUB3h/I22L8RxlFzPJswevKcCYVqb6h2qr7uec909+n3x99hc6Z7hKv8fAGDfxfGSuNOdhu67vz1d6a/91Ibvl9reOw+eXFjfpBsRvPv1dXr76+laZ6yWWnfvVL83/h6bnar3bboPAGDXxZ3rONMdx0vS2tvf/LOSrkcYjzPfcz1wWSV459b7+j1j/VHL1admcuupq+zdl86XzJX2bLIPAGAfxBtL4uHJONOd1oaC93dHZ6uZTx8+v1TbhBsZvHMz3VpaG+rvjNU6Q3tM7d3J9ZXO5dY7uX1zSvsAAPZFvC4wQnQ8RBm/4252F7hf/XKx0v3ujp08Pj1fzXz0x8mFvTblxgXv/lpffz3t6/9OldSHeqZmw9B86WxuPQztmyrtAwDYJ9cJ3h/vW/AekvZOzY7VozZVz613xuanZsPYbOl8SR8AwL7pjprEKwPTWhe40/Vvj05XM5892uKjJmPhcJ3wmPaWzA7Vp2b/r/rUXKe0DwBgH8UDkvGgZLynO60NBe/3296YOdzWhyvDWEBcJzymvSWzuZ5Ym5odq5fMh6k9cmul+5b0AQDss/giZXwcJ97T3V+PoyXd8ZLOj8dnq9cJvrfNrxMMQ0FxnbXS3lTaM7RXaqindD4M9Q6tlexb2gcAsO/iM/DxRcr4ME68pzvXEyJ0R9+brbleJRiqBO9OFxrHwmPa0xnqS9dTaU83V6I/t8781Exaz/XkrNMHAMBy9Rn4CN5x5zvucscrA+MhyhBnuuN4SdzpjtD9yy58Mn4OcwZM4RUAYHfEx3Tii5RxfjsenuyLtTheMued7o7gnSF4AwDsngjX8XGceE93vDIw3l4y14OUOVsbvAEAYJsI3gAAUIHgDQAAFQjeAABQgeANAAAVCN4AAFCB4A0AABUI3gAAUIHgDQAAFQjeAABQgeANAAAVCN4AAFCB4A0AABUI3gAAUIHgDQAAFQjeAABQgeANAAAVCN4AAFCB4A0AABVcCN4HBwcAAMCGXQreAADAPARvAACY3bL5F8JoIRyaQtH1AAAAAElFTkSuQmCC" InformativeScreenshot="e3d06081c0bdcb9b4f551921def7cff9.png" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Dados públicos de produtos listados e de balcão | B3' /&gt;" SearchSteps="FuzzySelector" Visibility="Interactive" />
+              </uix:NClick.Target>
+            </uix:NClick>
+            <uix:NClick ClickType="Single" DisplayName="Click 'Baixar arquivo'" sap:VirtualizedContainerService.HintSize="358,166" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="Simulate" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="d15123d1-ccd0-4196-a9d0-4d6b6e926fc9" Version="V1">
+              <uix:NClick.Target>
+                <uix:TargetAnchorable BrowserURL="https://arquivos.b3.com.br/Web/Consolidated?lang=pt" ContentHash="cYVtPsYvVEmF1gL73hDgaw" DesignTimeRectangle="565, 645, 86, 15" ElementType="Text" FriendlyName="'Baixar arquivo'" FullSelectorArgument="&lt;webctrl id='bvmf_iframe' tag='IFRAME' /&gt;&lt;webctrl tag='DIV' innertext='Negócios Consolidados do Pregão (Listado)Baixar arquivo / Consultar na Tela' /&gt;&lt;webctrl aaname='Baixar arquivo' parentid='collapse' tag='A' /&gt;" FuzzySelectorArgument="&lt;webctrl id='bvmf_iframe' tag='IFRAME' /&gt;&lt;webctrl tag='DIV' innertext='Negócios Consolidados do Pregão (Listado)Baixar arquivo / Consultar na Tela' /&gt;&lt;webctrl aaname='Baixar arquivo' parentid='collapse' tag='A' type='' class='' check:text='Baixar arquivo' /&gt;" Guid="b022b0c7-f5a5-458f-bc9e-61f8f9f1e570" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAAFoAAAATCAYAAAAQ/xqmAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAQcSURBVFhH7ZjPb9pIFMf7Z+x1/4xee+SYI1eOOaKeUG9UWmlzjHppDnthtRekblSIEpKQqmx+VA3ZtvlRNV1rN6vGxhhsCsaAQN99z8yYMTiUrUQqlXwlK/PD45n3ee/NDLmHeagv/kp5B3jy6Dd8EtVF1BxA/43CTw/x86/r+OPkAH8erOPp44f45dQV/Yup+UQ0qedc4oxBn1/C6YnGBdbcQN8prDvQt6QJ0PaVjZ0L9XGgubPmfgOr+Qpyjqh+B7JPK4gdNkTt6zUBev/FNRKHKugaVrd0JMot8cY09WHXv7NDr+fCboxfo/6/IkGnP4iK1MBGar2Ksqhi0IV97fjRfl7vikZWH16zMyz2OrCbah/JbcOTyeG6OL8kR2rNURuLx3XIsA71/9OCJ5pDumksejQ/zcnru2pAb8vmDjRNeb/jjcbJ+VRF9fM3x+1hhWxqokzBuX/lwhuINqHZQLfqWC7UYHO56yCdN7ByXCfQdaxt64gH0d5CZsPEvl/u0LfoPU0YoVtIFOs+OO21gXjRQpYz5o2JWM5EWUL5YGJpz0SyYCLzfhL01LGgtW1UkN7l9TlD0DxvzsDqG3r/nYXUpoH0Hj3SRp7vOJyt+nFUv4tswUDOhyDVxNomBeCgD61sILZV9deVOzYRzxMH5bORoGPbJlZK4ikauP/cQNaQXmfviiJrwOAtaH5FBU1qs+FUr4q/cmJamCo2LHkqooUMu7dhQR/WJjVtLIN+ZiBjiiqD2BiDM/iMtbwSTDODpt9dZxUsvWr6ZV9/VRHn+icLSzIQpf6ltqIdBEok6NS7Nmxn9OhXNaQIVBA5BC77Sjqjgvi6hDsGmkURFSfj164VQIM2tAsLq9KZlBWBsWzY67DhIU0b60e0dDqpSnNHOE070r8KtO8kP4K54iK3XcEOddlvjYlvAOxQYiZqs20dJE5Zv529t2nhPLiJqHDHQVNK0aITlMrLAbwudopk6IWyj6nGRBg+0hfGCtAB2HYdSRW8r37Yxoj5AltZY/32iYHUGWUQcYiXhtcrj24mE8ERyvSZD8M2crs67bdU/kj74tHnYTvLqmH5WTRojxf5wqH06aL8khfPByXtdZsUCcG+2kO5NBbRN4L+wthx0NIx74MBfoYlfldsJGCxLRojHdfjK+oUR7TpYkBzZEqUpfKfN7xF8p4c3E6GAaZuM5Ggf3yu40Fu9MTo8EueiEGDFkHnA4nSdq+C5ZKFlaiIbthIb5NHpQE0LrNF+6dONxPe2+ibKUr9VKGCzBFFxEygyXnTxk6AJvWayNI580DYtFSsYV+NWIbylu7K0mY+0A5vjmj/fdp6ftgdHuyBrmtI5kfMEgcObGk7aQL0Iii0B9+S7kDfkhYStGfQD63QXWz+WkjQ30J3oG9FwH9JSccK00CG2QAAAABJRU5ErkJggg==" InformativeScreenshot="b7b6d7bb426a66a2238f59b0ba08ce82.png" Reference="Bv_A5Ya23E2Tr8jUxhCB5A/tYbPyU9rkUukDkSOW6PVfg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Dados públicos de produtos listados e de balcão | B3' /&gt;" SearchSteps="Selector" Visibility="Interactive">
+                  <uix:TargetAnchorable.Anchors>
+                    <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                      <uix:Target DesignTimeRectangle="565, 630, 515, 18" ElementType="Text" FriendlyName="'Baixar arquivo'" FullSelectorArgument="[String.Format(&quot;&lt;webctrl id='bvmf_iframe' tag='IFRAME' /&gt;&lt;webctrl parentid='collapse' tag='DIV' innertext='{0}' /&gt;&lt;webctrl parentid='collapse' tag='P' /&gt;&quot;, dataPregao)]" FuzzySelectorArgument="&lt;webctrl id='bvmf_iframe' tag='IFRAME' /&gt;&lt;webctrl parentid='collapse' tag='DIV' innertext='Negócios Consolidados do Pregão (Listado)Baixar arquivo / Consultar na Tela28/04/2022 20:46' /&gt;&lt;webctrl parentid='collapse' tag='P' type='' class='fonte primary-text name-publication' aaname='Negócios Consolidados do Pregão (Listado)' check:text='Negócios Consolidados do Pregão (Listado)' /&gt;" ImageBase64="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" SearchSteps="Selector" />
+                    </scg:List>
+                  </uix:TargetAnchorable.Anchors>
+                </uix:TargetAnchorable>
+              </uix:NClick.Target>
+            </uix:NClick>
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="0, 0, 0, 0" BrowserType="Chrome" ContentHash="AFG1HZ5Nbkytco6txA5uwA" IconBase64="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" InformativeScreenshot="c6d390f07393d9bb722fc6bfb7a8132d.png" Reference="Bv_A5Ya23E2Tr8jUxhCB5A/FV6tUF7AiUiIIeumEERnhQ" Selector="&lt;html app='chrome.exe' title='Dados públicos de produtos listados e de balcão | B3' /&gt;" Url="https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/consultas/boletim-diario/dados-publicos-de-produtos-listados-e-de-balcao/" />
+      </uix:NApplicationCard.TargetApp>
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+    </uix:NApplicationCard>
+  </Sequence>
+</Activity>
